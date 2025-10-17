@@ -1,0 +1,45 @@
+body  {
+    width: 1200px;
+    height: 50px;
+    margin: auto;
+    background: cornflowerblue;
+}
+ main Header{
+        text-align: center;
+        height: 100px;
+        background-color: darkorange;
+    }
+ main  nav{
+        text-align: center;
+        width: 1200px;
+        height: 100px;
+        background-color: aqua;
+    }
+ main #Content{
+        width: 1200px;
+        height: 200px;
+        background-color: goldenrod;
+    }
+ #left h1{
+     text-align: center;
+     width: 75px;
+     background-color: darkcyan;
+     height: 200px;
+     font-size: 18px;
+     margin-left: auto;
+ }
+ #right h1{
+     margin-right: auto;
+    text-align: center;
+     width: 75px;
+     height: 200px;
+     font-size: 18px;
+     background-color: dimgray;
+
+ }
+
+ main   footer{
+        width: 1200px;
+        height: 100px;
+        background-color: firebrick;
+    }
